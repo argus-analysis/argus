@@ -8,6 +8,7 @@ This GitHub repository begins with the current stable public state of ARGUS. Ear
 - The Skill files in `plugin/skills/argus/` are byte-identical to `skill/V1.0.0/argus/`; the protocol and the wrapper are unchanged.
 - Licensing decision: the Skill wrapper and the plugin are published under CC BY-SA 4.0, like the protocol.
 - The plugin package has its own version number, independent of the protocol and wrapper versions.
+- `.gitattributes`: the default rule now reads `* text=auto eol=lf`, so files installed from the directory match the validated files on every platform.
 
 ## 2026-09-17 — ARGUS Skill 1.0.0
 
