@@ -1,0 +1,21 @@
+{
+  "name": "argus",
+  "displayName": "ARGUS",
+  "version": "1.0.0",
+  "description": "Apply the open ARGUS protocol to the rigorous critical analysis of argumentative texts.",
+  "author": {
+    "name": "François Vadrot",
+    "email": "contact@argus-protocol.org",
+    "url": "https://www.argus-protocol.org"
+  },
+  "homepage": "https://www.argus-protocol.org",
+  "repository": "https://github.com/argus-analysis/argus",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "critical-analysis",
+    "argumentation",
+    "source-verification",
+    "research",
+    "media-analysis"
+  ]
+}

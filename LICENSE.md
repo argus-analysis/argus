@@ -20,4 +20,4 @@ Human-readable deed:
 
 https://creativecommons.org/licenses/by-sa/4.0/
 
-The installable Skill archive includes a copy of the ARGUS Protocol. Redistribution or adaptation of the protocol content contained in that archive remains subject to CC BY-SA 4.0.
+The ARGUS Skill execution wrapper (`skill/`) and the ARGUS plugin for Claude (`plugin/`), including the copy of the protocol they bundle and their documentation, are published under the same **CC BY-SA 4.0** licence.

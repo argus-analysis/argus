@@ -59,6 +59,10 @@ For related texts:
 
 See [Using the ARGUS Skill](docs/skill.md) for details and known limitations.
 
+## ARGUS plugin for Claude
+
+The [`plugin/`](plugin/) folder packages ARGUS Skill 1.0.0 as a plugin for the Claude directory (`.claude-plugin/plugin.json`, `skills/argus/`). Its Skill files are byte-identical to `skill/V1.0.0/argus/`. The plugin contains no hook, MCP server or executable code.
+
 ## Integrity and checksums
 
 Repository release files are hashed in [`CHECKSUMS.sha256`](CHECKSUMS.sha256).
@@ -76,4 +80,4 @@ The repository preserves earlier stable releases under `protocol/` and `skill/`;
 
 ## Licence
 
-The ARGUS Protocol is published under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**. See [LICENSE.md](LICENSE.md) and the licence page on the ARGUS website.
+The ARGUS Protocol, the Skill wrapper and the Claude plugin are published under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**. See [LICENSE.md](LICENSE.md) and the licence page on the ARGUS website.
