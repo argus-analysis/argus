@@ -1,4 +1,4 @@
-# ARGUS
+# ARGUS Protocol
 
 **ARGUS** (*Analytical Rigor Guided by a Universal and Systematic protocol*) is an open, versioned protocol for the critical analysis of argumentative texts. This plugin packages the ARGUS Skill, the execution wrapper that lets Claude apply the published protocol step by step and declare what it did.
 
