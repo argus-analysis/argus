@@ -1,14 +1,14 @@
 88b8358e74b1b68d31fd7a5f83a4156ccb209d860c008f8ad99ae09e72fc5234  ./.gitattributes
 f1f7e6f767cb8ce3dff83e1dac1af0768454553395f3e07b5692c9612eb9feeb  ./.gitignore
-042a75af79e14d3334030b1f8626285e98c7ec84f15fa1dda3883b7b5544ed2e  ./CHANGELOG.md
+edf3706bcc6d54b08fcc718831edee09777ed9ec4c8269ea082f3c92010212c1  ./CHANGELOG.md
 57c10a673dfc643a5953bf3496ef1f23215439c376189c47b35e483cecb007e1  ./CITATION.cff
 ec7b179f4971a811d10c9ed635ea18d00423f00235c505cd31640d9db0734f7b  ./docs/skill.md
 6d4150c5802df5d624f62a088bf9a360a05b62d03f68018e94f78a31bf92895d  ./docs/versioning.md
 c62253de7a7a59aa2cbc4fead1784fd8f2d30ffc350b35945b8afc48496377d3  ./LICENSE.md
 767f14ab4978a0f29d84d43c400f4e30b757cce11f16ea6027863c382dfa7d08  ./plugin/.claude-plugin/icon.png
-8a56e18e5525fd9717f06e065c199682df6a473041a6ebd46d92c18f02fb7adc  ./plugin/.claude-plugin/plugin.json
+6d826b3b690604131649299e1c2caa8699e37387a897abbb63418804c1702ce0  ./plugin/.claude-plugin/plugin.json
 b81fd2f93f9df815eb8be0ad1f7222927c4c13efea76370ce6c46f4d47e26e81  ./plugin/LICENSE
-5972ee64cfb104d719544e6e25d7585c7008244ff30dce7cb5abea21da22c957  ./plugin/README.md
+ff92b460bc1bd2f6aa273d42a6ead1aaf0446bb7fa18ca1f63416107b5710f54  ./plugin/README.md
 29504e4e4094e195e8e1e1b118cbba8d31202f09d7b42370d44daea09a27dec7  ./plugin/skills/argus/agents/openai.yaml
 4d4929996358cd1359d0349c3cee93c8e54d39a4ca5f3143861b2bff8dc7feee  ./plugin/skills/argus/references/argus-protocol-fr.md
 33b5c15e97e989a86d4f8e9c76fe62e312cdbd125f5ffd2dcdefaf8daa2da8c6  ./plugin/skills/argus/references/execution-rules.md
