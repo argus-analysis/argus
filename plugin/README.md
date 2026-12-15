@@ -40,7 +40,7 @@ The plugin contains one Skill and its reference files, all plain Markdown:
 - `skills/argus/references/execution-rules.md`, `output-template-fr.md`, `versions-fr.md`: execution guidance, default output structure and version history;
 - `skills/argus/wrapper-versions.md`: wrapper history.
 
-It has no hook, no MCP server, no script and no executable code. It sends nothing to ARGUS, to its author or to any third party, and stores nothing. When the protocol calls for external verification of a claim, Claude uses the web search already available in the conversation, if any, and labels what was verified and what was not.
+It has no hook, no MCP server, no script and no executable code. It sends nothing to ARGUS, to its author or to any third party, and stores nothing. See the [privacy policy](PRIVACY.md). When the protocol calls for external verification of a claim, Claude uses the web search already available in the conversation, if any, and labels what was verified and what was not.
 
 ## Limits
 

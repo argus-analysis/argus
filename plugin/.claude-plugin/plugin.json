@@ -10,6 +10,9 @@
   },
   "homepage": "https://www.argus-protocol.org",
   "repository": "https://github.com/argus-analysis/argus",
+  "documentationUrl": "https://www.argus-protocol.org/en/skill.html",
+  "supportUrl": "https://www.argus-protocol.org/en/contact.html",
+  "privacyPolicyUrl": "https://github.com/argus-analysis/argus/blob/main/plugin/PRIVACY.md",
   "license": "CC-BY-SA-4.0",
   "keywords": [
     "critical-analysis",
